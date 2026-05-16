@@ -1,0 +1,1252 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="UP2 Wedding Studio - Wedding organizer modern dengan konsep elegan, intimate, dan cinematic untuk momen pernikahan impian.">
+    <title>UP2 Wedding Studio | Premium Wedding Organizer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    },
+                    colors: {
+                        ivory: {
+                            50: '#FFFAF0',
+                            100: '#FDF6E3',
+                            200: '#F5E6D3',
+                        },
+                        champagne: {
+                            300: '#E5D3B3',
+                            400: '#D4AF37',
+                            500: '#C5A017',
+                            600: '#AA8811',
+                        },
+                        blush: {
+                            50: '#FFF0F5',
+                            100: '#FFE4E1',
+                            200: '#FFC0CB',
+                            300: '#FFB6C1',
+                        },
+                        nude: {
+                            100: '#F5F5DC',
+                            200: '#EAE0C8',
+                            300: '#D2B48C',
+                        },
+                        onyx: {
+                            800: '#333333',
+                            900: '#1A1A1A',
+                        }
+                    },
+                    boxShadow: {
+                        'glass': '0 8px 32px 0 rgba(212, 175, 55, 0.1)',
+                        'card': '0 15px 40px -10px rgba(26, 26, 26, 0.08)',
+                        'glow': '0 0 40px rgba(212, 175, 55, 0.25)',
+                    },
+                    animation: {
+                        'float': 'float 7s ease-in-out infinite',
+                        'float-delayed': 'float 7s ease-in-out infinite 3.5s',
+                        'pulse-wa': 'pulse-wa 2s infinite',
+                        'pulse-soft': 'pulse-soft 2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'fade-in': 'fadeIn 1s ease-out',
+                        'marquee': 'marquee 30s linear infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-15px)' },
+                        },
+                        'pulse-wa': {
+                            '0%': { boxShadow: '0 0 0 0 rgba(37, 211, 102, 0.5)' },
+                            '70%': { boxShadow: '0 0 0 15px rgba(37, 211, 102, 0)' },
+                            '100%': { boxShadow: '0 0 0 0 rgba(37, 211, 102, 0)' },
+                        },
+                        'pulse-soft': {
+                            '0%, 100%': { opacity: 1 },
+                            '50%': { opacity: .7 },
+                        },
+                        fadeIn: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        marquee: {
+                            '0%': { transform: 'translateX(0%)' },
+                            '100%': { transform: 'translateX(-50%)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #FFFAF0; color: #333333; }
+
+        /* Glass Navbar */
+        .glass-nav {
+            background: rgba(255, 250, 240, 0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+            transition: all 0.5s ease;
+        }
+        .glass-nav.scrolled {
+            background: rgba(255, 250, 240, 0.98);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+            padding-top: 1rem;
+            padding-bottom: 1rem;
+        }
+
+        /* Nav Link Underline */
+        .nav-link { position: relative; }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 1px;
+            bottom: -4px;
+            left: 0;
+            background-color: #D4AF37;
+            transition: width 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+        .nav-link:hover::after { width: 100%; }
+
+        /* Cinematic Hover Zoom */
+        .img-cinematic-container { overflow: hidden; }
+        .img-cinematic { transition: transform 1.2s cubic-bezier(0.25, 0.46, 0.45, 0.94); }
+        .img-cinematic-container:hover .img-cinematic { transform: scale(1.08); }
+
+        /* Gradients */
+        .bg-wedding-gradient {
+            background: linear-gradient(135deg, #FFFAF0 0%, #FFF0F5 50%, #F5F5DC 100%);
+        }
+        .bg-luxury-gradient {
+            background: linear-gradient(135deg, #1A1A1A 0%, #333333 100%);
+        }
+        .text-gradient-gold {
+            background: linear-gradient(135deg, #D4AF37 0%, #AA8811 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Glass Card Elements */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+        }
+        
+        .glossy-badge {
+            background: linear-gradient(135deg, rgba(255,255,255,0.9) 0%, rgba(255,255,255,0.5) 100%);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255,255,255,0.6);
+        }
+
+        /* Masonry Support */
+        .masonry-grid {
+            column-count: 2;
+            column-gap: 1rem;
+        }
+        @media (min-width: 640px) { .masonry-grid { column-gap: 1.5rem; } }
+        @media (min-width: 1024px) { .masonry-grid { column-count: 3; } }
+        .masonry-item { break-inside: avoid; margin-bottom: 1rem; transition: opacity 0.5s ease, transform 0.5s ease; }
+        @media (min-width: 640px) { .masonry-item { margin-bottom: 1.5rem; } }
+
+        /* Accordion Logistics */
+        .faq-content {
+            transition: max-height 0.4s ease, opacity 0.4s ease, padding 0.4s ease;
+            max-height: 0; opacity: 0; overflow: hidden;
+        }
+        .faq-content.open { max-height: 300px; opacity: 1; padding-bottom: 1.5rem; }
+        .faq-icon { transition: transform 0.4s ease; }
+        .faq-icon.open { transform: rotate(180deg); }
+        
+        /* Timeline */
+        .timeline-line::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 20px;
+            height: 100%;
+            width: 1px;
+            background: linear-gradient(to bottom, #D4AF37, transparent);
+        }
+        @media (min-width: 768px) {
+            .timeline-line::before {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+        }
+
+        /* Play Button Pulse */
+        .play-btn-pulse {
+            box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.3);
+            animation: pulse-play 2s infinite;
+        }
+        @keyframes pulse-play {
+            70% { box-shadow: 0 0 0 20px rgba(255, 255, 255, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(255, 255, 255, 0); }
+        }
+    </style>
+    <link rel="icon" type="image/png" href="favicon.png">
+</head>
+<body class="font-sans antialiased selection:bg-champagne-400 selection:text-white">
+
+    <!-- ================= 1. STICKY NAVBAR ================= -->
+    <nav id="navbar" class="fixed w-full z-[100] glass-nav py-4 transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center">
+                <!-- Brand Logo -->
+                <a href="#" class="flex-shrink-0 flex items-center gap-3 group">
+                    <div class="w-10 h-10 bg-onyx-900 text-champagne-400 rounded-full flex items-center justify-center font-serif italic font-bold text-xl shadow-glass border border-champagne-300 overflow-hidden">
+                        U
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-serif font-bold text-xl tracking-tight text-onyx-900 leading-none">UP2 Wedding</span>
+                        <span class="text-[9px] font-sans font-bold text-champagne-600 uppercase tracking-[0.25em] mt-0.5">Studio</span>
+                    </div>
+                </a>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden lg:flex items-center space-x-8">
+                    <a href="#paket" class="nav-link text-sm font-medium text-onyx-800 hover:text-champagne-600 transition-colors">Paket</a>
+                    <a href="#tentang" class="nav-link text-sm font-medium text-onyx-800 hover:text-champagne-600 transition-colors">Tentang</a>
+                    <a href="#portfolio" class="nav-link text-sm font-medium text-onyx-800 hover:text-champagne-600 transition-colors">Portfolio</a>
+                    <a href="#layanan" class="nav-link text-sm font-medium text-onyx-800 hover:text-champagne-600 transition-colors">Layanan</a>
+                    <a href="#testimoni" class="nav-link text-sm font-medium text-onyx-800 hover:text-champagne-600 transition-colors">Testimoni</a>
+                    <a href="#faq" class="nav-link text-sm font-medium text-onyx-800 hover:text-champagne-600 transition-colors">FAQ</a>
+                </div>
+
+                <!-- Desktop CTA -->
+                <div class="hidden lg:block pl-6 border-l border-champagne-300">
+                    <a href="#konsultasi" class="inline-flex items-center justify-center px-7 py-2.5 bg-onyx-900 hover:bg-champagne-500 text-white text-sm font-medium rounded-full transition-all duration-500 shadow-md transform hover:-translate-y-0.5">
+                        Konsultasi Wedding
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="lg:hidden flex items-center gap-4">
+                    <a href="#konsultasi" class="text-[10px] font-bold bg-onyx-900 text-white px-4 py-2 rounded-full shadow-sm uppercase tracking-wider">Konsultasi</a>
+                    <button id="mobile-menu-btn" class="text-onyx-900 focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-ivory-50/95 backdrop-blur-xl border-t border-champagne-300 absolute w-full shadow-2xl pb-6 top-full left-0">
+            <div class="px-4 pt-4 space-y-1">
+                <a href="#paket" class="block px-4 py-3 text-sm font-medium text-onyx-800 hover:bg-champagne-300/20 rounded-xl">Paket Wedding</a>
+                <a href="#tentang" class="block px-4 py-3 text-sm font-medium text-onyx-800 hover:bg-champagne-300/20 rounded-xl">Tentang Studio</a>
+                <a href="#portfolio" class="block px-4 py-3 text-sm font-medium text-onyx-800 hover:bg-champagne-300/20 rounded-xl">Portfolio</a>
+                <a href="#layanan" class="block px-4 py-3 text-sm font-medium text-onyx-800 hover:bg-champagne-300/20 rounded-xl">Layanan Kami</a>
+                <a href="#faq" class="block px-4 py-3 text-sm font-medium text-onyx-800 hover:bg-champagne-300/20 rounded-xl">FAQ</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- ================= 2. HERO SECTION ================= -->
+        <section class="relative pt-24 pb-12 md:pt-40 md:pb-24 overflow-hidden bg-wedding-gradient border-b border-blush-100">
+            <!-- Dreamy Blur Blobs -->
+            <div class="absolute top-0 right-0 w-full h-full overflow-hidden pointer-events-none z-0 opacity-60">
+                <div class="absolute -top-32 -right-32 w-[40rem] h-[40rem] bg-blush-200 rounded-full blur-[120px]"></div>
+                <div class="absolute top-1/2 -left-20 w-[30rem] h-[30rem] bg-champagne-300 rounded-full blur-[100px]"></div>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="lg:grid lg:grid-cols-12 lg:gap-8 items-center flex flex-col-reverse lg:flex-row">
+                    
+                    <!-- Left: Content -->
+                    <div class="text-center md:max-w-2xl md:mx-auto lg:col-span-6 lg:text-left mt-8 lg:mt-0 animate-fade-in">
+                        <p class="text-[10px] md:text-xs text-champagne-600 font-bold uppercase tracking-[0.2em] mb-4">
+                            Demo Template Landing Page Wedding - UP2WebKit
+                        </p>
+                        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glossy-badge text-onyx-900 font-bold text-[10px] mb-4 uppercase tracking-widest shadow-sm">
+                            <span class="text-champagne-500"><i class="fas fa-heart"></i></span> Premium Wedding Planner
+                        </div>
+                        <h1 class="text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-onyx-900 tracking-tight leading-[1.1] mb-4 md:mb-6">
+                            Mewujudkan Wedding Dream, <br>
+                            <span class="text-gradient-gold font-light italic text-3xl md:text-5xl lg:text-[3.5rem]">Lebih Elegan & Berkesan</span>
+                        </h1>
+                        <p class="text-sm md:text-base text-onyx-800/80 sm:text-lg leading-relaxed font-light mb-8 max-w-lg mx-auto lg:mx-0">
+                            Wedding organizer modern dengan konsep elegan, *intimate*, dan *cinematic* untuk menciptakan momen pernikahan impian yang tak terlupakan sepanjang masa.
+                        </p>
+                        
+                        <div class="flex flex-col sm:flex-row gap-3 md:gap-4 justify-center lg:justify-start mb-8 md:mb-12">
+                            <a href="#konsultasi" class="px-8 py-3.5 md:py-4 text-sm font-bold rounded-full text-white bg-onyx-900 hover:bg-champagne-500 transition-all duration-500 shadow-card text-center hover:-translate-y-1 transform">
+                                Konsultasi Wedding
+                            </a>
+                            <a href="#portfolio" class="px-8 py-3.5 md:py-4 text-sm font-bold rounded-full text-onyx-900 bg-white/50 hover:bg-white transition-all text-center flex items-center justify-center border border-champagne-300 backdrop-blur-sm">
+                                <i class="far fa-images text-champagne-600 mr-2"></i> Lihat Portfolio
+                            </a>
+                        </div>
+
+                        <!-- Trust Metrics (Compact) -->
+                        <div class="flex flex-wrap justify-center lg:justify-start gap-4 md:gap-8 items-center pt-6 border-t border-champagne-300/50">
+                            <div class="flex items-center gap-2 md:gap-3">
+                                <div class="w-8 h-8 md:w-10 md:h-10 rounded-full bg-white flex items-center justify-center shadow-sm text-champagne-500 text-sm md:text-lg border border-champagne-100"><i class="fas fa-ring"></i></div>
+                                <div class="text-left">
+                                    <p class="text-xs md:text-sm font-extrabold text-onyx-900 leading-tight">300+</p>
+                                    <p class="text-[8px] md:text-[9px] font-bold text-onyx-800/60 uppercase tracking-widest">Wedding Event</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-2 md:gap-3">
+                                <div class="w-8 h-8 md:w-10 md:h-10 rounded-full bg-white flex items-center justify-center shadow-sm text-blush-300 text-sm md:text-lg border border-champagne-100"><i class="fas fa-star"></i></div>
+                                <div class="text-left">
+                                    <p class="text-xs md:text-sm font-extrabold text-onyx-900 leading-tight">4.9/5</p>
+                                    <p class="text-[8px] md:text-[9px] font-bold text-onyx-800/60 uppercase tracking-widest">Couple Rating</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Cinematic Visual -->
+                    <div class="lg:col-span-6 relative w-[80%] sm:w-2/3 lg:w-full max-w-[450px] lg:max-w-none mx-auto">
+                        <!-- Main Image -->
+                        <div class="relative z-20 rounded-t-full rounded-b-[2rem] md:rounded-b-[3rem] overflow-hidden aspect-[3/4] shadow-2xl border-4 border-white/60 animate-float">
+                            <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="Wedding Couple" class="w-full h-full object-cover opacity-95">
+                            <!-- Soft overlay -->
+                            <div class="absolute inset-0 bg-champagne-500/10 mix-blend-overlay"></div>
+                        </div>
+                        
+                        <!-- Floating Card 1 -->
+                        <div class="absolute top-1/4 -left-4 md:-left-8 z-30 glass-card p-2 md:p-4 rounded-2xl flex items-center gap-2 md:gap-3 shadow-glass animate-float-delayed">
+                            <div class="w-8 h-8 md:w-10 md:h-10 rounded-full bg-ivory-50 text-champagne-600 flex items-center justify-center text-sm md:text-xl shrink-0 border border-champagne-300/50"><i class="fas fa-crown"></i></div>
+                            <div>
+                                <p class="text-[8px] md:text-[10px] text-onyx-900 font-extrabold uppercase tracking-wider leading-tight">Luxury Expert</p>
+                                <p class="text-[7px] md:text-[9px] text-onyx-800/60 font-medium">Premium Service</p>
+                            </div>
+                        </div>
+
+                        <!-- Floating Card 2 -->
+                        <div class="absolute bottom-1/4 -right-4 md:-right-8 z-30 bg-onyx-900/90 backdrop-blur-md p-3 md:p-4 rounded-xl md:rounded-2xl flex flex-col items-center shadow-2xl border border-champagne-600/30 animate-float">
+                            <div class="text-blush-300 text-lg md:text-2xl mb-1"><i class="fas fa-calendar-check"></i></div>
+                            <p class="text-[7px] md:text-[10px] text-white font-extrabold uppercase tracking-widest text-center leading-tight">Free<br>Consultation</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- NEW 2.5: TRUSTED VENUE PARTNER (Marquee) -->
+        <section class="py-10 bg-white border-b border-ivory-200 overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-6 text-center">
+                <p class="text-[10px] text-onyx-800/40 font-bold uppercase tracking-[0.2em]">Trusted Venue Partner</p>
+            </div>
+            <div class="w-full inline-flex flex-nowrap overflow-hidden [mask-image:_linear-gradient(to_right,transparent_0,_black_128px,_black_calc(100%-128px),transparent_100%)]">
+                <ul class="flex items-center justify-start w-max [&_li]:mx-10 [&_img]:max-w-none animate-marquee text-onyx-800/40 text-xl md:text-2xl font-serif font-bold italic">
+                    <li>Hotel Mulia</li>
+                    <li>Fairmont</li>
+                    <li>Ayana Resort</li>
+                    <li>Plataran</li>
+                    <li>Ritz Carlton</li>
+                    <li>The Langham</li>
+                    <!-- Duplicate for infinite scroll -->
+                    <li>Hotel Mulia</li>
+                    <li>Fairmont</li>
+                    <li>Ayana Resort</li>
+                    <li>Plataran</li>
+                    <li>Ritz Carlton</li>
+                    <li>The Langham</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- NEW 2.8: FEATURED LOVE STORY -->
+        <section class="py-24 bg-ivory-50 relative overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <span class="text-champagne-600 font-bold tracking-[0.2em] text-xs uppercase mb-4 block">Featured Love Story</span>
+                </div>
+                
+                <div class="bg-white rounded-[3rem] p-6 md:p-12 shadow-card border border-champagne-100 flex flex-col lg:flex-row items-center gap-10">
+                    <div class="w-full lg:w-1/2 relative">
+                        <div class="rounded-[2rem] overflow-hidden aspect-[4/5] img-cinematic-container">
+                            <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=800&q=80" alt="Sarah & Michael" class="w-full h-full object-cover img-cinematic">
+                            <div class="absolute inset-0 bg-gradient-to-t from-onyx-900/60 to-transparent"></div>
+                            <div class="absolute bottom-8 left-8 text-white">
+                                <h3 class="font-serif text-3xl font-bold mb-1">Sarah & Michael</h3>
+                                <p class="text-xs tracking-widest uppercase font-medium text-champagne-300">Intimate Elegance</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="w-full lg:w-1/2 lg:pl-8">
+                        <i class="fas fa-quote-left text-4xl text-champagne-300 mb-6 opacity-50"></i>
+                        <h3 class="text-2xl md:text-3xl font-serif font-bold text-onyx-900 mb-6 leading-snug">
+                            "Perjalanan cinta Sarah & Michael dirayakan dalam intimate wedding penuh kehangatan bersama keluarga terdekat."
+                        </h3>
+                        <p class="text-onyx-800/70 font-light text-sm md:text-base leading-relaxed mb-8">
+                            Setiap momen didesain untuk menceritakan kisah perjalanan mereka. Mulai dari dekorasi bunga bernuansa *blush* yang merepresentasikan pertemuan pertama mereka di musim semi, hingga makan malam hangat di bawah kilauan lampu kristal. Sebuah perayaan cinta yang tak lekang oleh waktu.
+                        </p>
+                        
+                        <div class="bg-ivory-100 p-6 rounded-2xl border border-champagne-200 inline-block w-full sm:w-max">
+                            <ul class="space-y-3 text-sm text-onyx-900 font-medium">
+                                <li class="flex items-center gap-3"><i class="far fa-calendar-alt text-champagne-600 w-4"></i> <span>14 Februari 2026</span></li>
+                                <li class="flex items-center gap-3"><i class="fas fa-map-marker-alt text-champagne-600 w-4"></i> <span>The Langham, Jakarta</span></li>
+                                <li class="flex items-center gap-3"><i class="fas fa-magic text-champagne-600 w-4"></i> <span>Luxury Modern Romantic</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 3. WEDDING PACKAGE ================= -->
+        <section id="paket" class="py-24 bg-white relative">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="text-champagne-600 font-bold tracking-[0.2em] text-xs uppercase mb-4 block">Our Collections</span>
+                    <h2 class="text-3xl md:text-4xl lg:text-5xl font-serif font-bold text-onyx-900 tracking-tight mb-4">Pilihan Paket Wedding</h2>
+                    <p class="text-onyx-800/60 font-medium text-sm md:text-base">Didesain secara personal untuk memenuhi visi pernikahan impian Anda, dari intimate hingga luxury grand ballroom.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Package 1 -->
+                    <div class="group rounded-[2rem] overflow-hidden bg-ivory-50 border border-champagne-300/30 hover:shadow-card transition-all duration-500 hover:-translate-y-2 relative flex flex-col h-full">
+                        <div class="relative aspect-[4/3] overflow-hidden img-cinematic-container">
+                            <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=600&q=80" alt="Intimate Wedding" class="w-full h-full object-cover img-cinematic">
+                            <div class="absolute inset-0 bg-gradient-to-t from-onyx-900/80 to-transparent opacity-60"></div>
+                            <div class="absolute bottom-4 left-4">
+                                <span class="bg-white/20 backdrop-blur-md border border-white/50 text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-widest">Most Popular</span>
+                            </div>
+                        </div>
+                        <div class="p-6 md:p-8 flex flex-col flex-grow">
+                            <h3 class="text-2xl font-serif font-bold text-onyx-900 mb-2 group-hover:text-champagne-600 transition-colors">Intimate Wedding</h3>
+                            <p class="text-[10px] text-onyx-800/50 uppercase tracking-widest font-bold mb-3 border-b border-champagne-300/30 pb-3">Start from <span class="text-lg text-champagne-600">Rp 50 Juta</span></p>
+                            
+                            <!-- NEW Comparison Label -->
+                            <p class="text-xs font-serif italic text-champagne-600 mb-5 bg-champagne-50/50 py-1.5 px-3 rounded-lg w-max border border-champagne-200">Ideal untuk: 50–150 Pax</p>
+                            
+                            <ul class="space-y-3 mb-8 text-sm text-onyx-800/80 font-medium flex-grow">
+                                <li class="flex items-center gap-3"><i class="fas fa-check text-champagne-500 text-xs"></i> <span>Venue untuk 100-200 Pax</span></li>
+                                <li class="flex items-center gap-3"><i class="fas fa-check text-champagne-500 text-xs"></i> <span>Aesthetic Decoration</span></li>
+                                <li class="flex items-center gap-3"><i class="fas fa-check text-champagne-500 text-xs"></i> <span>Catering Premium</span></li>
+                                <li class="flex items-center gap-3"><i class="fas fa-check text-champagne-500 text-xs"></i> <span>Basic WO Team (4 Crew)</span></li>
+                            </ul>
+                            
+                            <a href="#konsultasi" class="w-full py-3 mt-auto rounded-full border border-onyx-900 text-onyx-900 font-bold text-sm hover:bg-onyx-900 hover:text-white transition-colors flex items-center justify-center">
+                                Booking Jadwal
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Package 2 -->
+                    <div class="group rounded-[2rem] overflow-hidden bg-ivory-50 border border-champagne-300/30 hover:shadow-card transition-all duration-500 hover:-translate-y-2 relative flex flex-col h-full">
+                        <div class="absolute top-0 right-8 w-12 h-16 bg-champagne-400 text-white flex flex-col items-center justify-center rounded-b-xl z-10 shadow-md">
+                            <i class="fas fa-star text-xs mb-1"></i>
+                            <span class="text-[8px] font-bold uppercase" style="writing-mode: vertical-rl;">Premium</span>
+                        </div>
+                        <div class="relative aspect-[4/3] overflow-hidden img-cinematic-container">
+                            <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=600&q=80" alt="Luxury Ballroom" class="w-full h-full object-cover img-cinematic">
+                            <div class="absolute inset-0 bg-gradient-to-t from-onyx-900/80 to-transparent opacity-60"></div>
+                        </div>
+                        <div class="p-6 md:p-8 flex flex-col flex-grow">
+                            <h3 class="text-2xl font-serif font-bold text-onyx-900 mb-2 group-hover:text-champagne-600 transition-colors">Luxury Ballroom</h3>
+                            <p class="text-[10px] text-onyx-800/50 uppercase tracking-widest font-bold mb-3 border-b border-champagne-300/30 pb-3">Start from <span class="text-lg text-champagne-600">Rp 150 Juta</span></p>
+                            
+                            <!-- NEW Comparison Label -->
+                            <p class="text-xs font-serif italic text-champagne-600 mb-5 bg-champagne-50/50 py-1.5 px-3 rounded-lg w-max border border-champagne-200">Ideal untuk: 300–1000 Pax</p>
+
+                            <ul class="space-y-3 mb-8 text-sm text-onyx-800/80 font-medium flex-grow">
+                                <li class="flex items-center gap-3"><i class="fas fa-check text-champagne-500 text-xs"></i> <span>Venue Hotel Bintang 5</span></li>
+                                <li class="flex items-center gap-3"><i class="fas fa-check text-champagne-500 text-xs"></i> <span>Grand Elegant Decoration</span></li>
+                                <li class="flex items-center gap-3"><i class="fas fa-check text-champagne-500 text-xs"></i> <span>Buffet & Food Stall Premium</span></li>
+                                <li class="flex items-center gap-3"><i class="fas fa-check text-champagne-500 text-xs"></i> <span>Full WO Team (8-10 Crew)</span></li>
+                            </ul>
+                            
+                            <a href="#konsultasi" class="w-full py-3 mt-auto rounded-full border border-onyx-900 text-onyx-900 font-bold text-sm hover:bg-onyx-900 hover:text-white transition-colors flex items-center justify-center bg-champagne-400/10">
+                                Booking Jadwal
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Package 3 -->
+                    <div class="group rounded-[2rem] overflow-hidden bg-ivory-50 border border-champagne-300/30 hover:shadow-card transition-all duration-500 hover:-translate-y-2 relative flex flex-col h-full">
+                        <div class="relative aspect-[4/3] overflow-hidden img-cinematic-container">
+                            <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=600&q=80" alt="Garden Wedding" class="w-full h-full object-cover img-cinematic">
+                            <div class="absolute inset-0 bg-gradient-to-t from-onyx-900/80 to-transparent opacity-60"></div>
+                            <div class="absolute bottom-4 left-4">
+                                <span class="bg-white/20 backdrop-blur-md border border-white/50 text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-widest">Aesthetic</span>
+                            </div>
+                        </div>
+                        <div class="p-6 md:p-8 flex flex-col flex-grow">
+                            <h3 class="text-2xl font-serif font-bold text-onyx-900 mb-2 group-hover:text-champagne-600 transition-colors">Garden Wedding</h3>
+                            <p class="text-[10px] text-onyx-800/50 uppercase tracking-widest font-bold mb-3 border-b border-champagne-300/30 pb-3">Start from <span class="text-lg text-champagne-600">Rp 85 Juta</span></p>
+                            
+                            <!-- NEW Comparison Label -->
+                            <p class="text-xs font-serif italic text-champagne-600 mb-5 bg-champagne-50/50 py-1.5 px-3 rounded-lg w-max border border-champagne-200">Ideal untuk: Outdoor Romantic</p>
+
+                            <ul class="space-y-3 mb-8 text-sm text-onyx-800/80 font-medium flex-grow">
+                                <li class="flex items-center gap-3"><i class="fas fa-check text-champagne-500 text-xs"></i> <span>Outdoor / Semi-Outdoor Venue</span></li>
+                                <li class="flex items-center gap-3"><i class="fas fa-check text-champagne-500 text-xs"></i> <span>Rustic Botanical Decoration</span></li>
+                                <li class="flex items-center gap-3"><i class="fas fa-check text-champagne-500 text-xs"></i> <span>Mingle & Buffet Setup</span></li>
+                                <li class="flex items-center gap-3"><i class="fas fa-check text-champagne-500 text-xs"></i> <span>WO Team (6 Crew)</span></li>
+                            </ul>
+                            
+                            <a href="#konsultasi" class="w-full py-3 mt-auto rounded-full border border-onyx-900 text-onyx-900 font-bold text-sm hover:bg-onyx-900 hover:text-white transition-colors flex items-center justify-center">
+                                Booking Jadwal
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 4. ABOUT WEDDING STUDIO ================= -->
+        <section id="tentang" class="py-16 md:py-24 bg-ivory-100 relative overflow-hidden">
+            <!-- Dreamy texture -->
+            <div class="absolute inset-0 opacity-[0.03] bg-[url('https://www.transparenttextures.com/patterns/floral-motif.png')] pointer-events-none"></div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                    
+                    <!-- Left: Images Storytelling -->
+                    <div class="grid grid-cols-2 gap-4 relative">
+                        <div class="space-y-4 pt-12">
+                            <div class="rounded-full rounded-tl-[4rem] overflow-hidden aspect-[3/4] img-cinematic-container shadow-xl">
+                                <img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=600&q=80" alt="Behind the scene" class="w-full h-full object-cover img-cinematic opacity-90 hover:opacity-100">
+                            </div>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="rounded-full rounded-br-[4rem] overflow-hidden aspect-[3/4] img-cinematic-container shadow-xl">
+                                <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=600&q=80" alt="Wedding Preparation" class="w-full h-full object-cover img-cinematic opacity-90 hover:opacity-100">
+                            </div>
+                        </div>
+                        <!-- Floating year badge -->
+                        <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-24 h-24 md:w-28 md:h-28 bg-white/90 backdrop-blur-md rounded-full shadow-glow flex flex-col items-center justify-center border-4 border-champagne-100">
+                            <p class="text-xl md:text-2xl font-serif font-bold text-champagne-600">8+</p>
+                            <p class="text-[7px] md:text-[8px] font-bold text-onyx-800 uppercase tracking-widest text-center">Years of<br>Experience</p>
+                        </div>
+                    </div>
+
+                    <!-- Right: Content -->
+                    <div class="lg:pl-8">
+                        <span class="text-champagne-600 font-bold tracking-[0.2em] text-xs uppercase mb-4 block">Tentang UP2 Wedding Studio</span>
+                        <h2 class="text-3xl md:text-4xl lg:text-5xl font-serif font-bold text-onyx-900 mb-6 tracking-tight leading-[1.2]">
+                            Merangkai Kisah Cinta dalam Sebuah Mahakarya.
+                        </h2>
+                        
+                        <div class="prose prose-lg text-onyx-800/70 font-light text-sm md:text-base leading-relaxed">
+                            <p class="mb-6">
+                                Kami percaya bahwa setiap pasangan memiliki cerita cintanya masing-masing yang unik. UP2 Wedding Studio hadir bukan sekadar sebagai *organizer*, melainkan sebagai sahabat yang akan mendengarkan, merencanakan, dan merealisasikan impian Anda.
+                            </p>
+                            <p class="mb-8">
+                                Dengan sentuhan estetika *modern luxury*, kami memperhatikan setiap detail terkecil—mulai dari bunga yang mekar, pencahayaan yang dramatis, hingga alur acara yang *seamless*. Fokus kami adalah membiarkan Anda dan keluarga menikmati momen bahagia tanpa sedikitpun beban pikiran.
+                            </p>
+                        </div>
+
+                        <div class="flex items-center gap-4 mt-8">
+                            <img src="https://ui-avatars.com/api/?name=Clarissa+T&background=F5E6D3&color=AA8811" alt="Founder" class="w-14 h-14 rounded-full border-2 border-champagne-300">
+                            <div>
+                                <p class="font-serif font-bold text-onyx-900 text-lg">Clarissa T.</p>
+                                <p class="text-[10px] text-champagne-600 font-bold uppercase tracking-widest">Founder & Lead Planner</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- NEW 4.5: WEDDING MOODBOARD / INSPIRATION -->
+        <section class="py-24 bg-white overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+                    <div class="max-w-2xl">
+                        <span class="text-champagne-600 font-bold tracking-[0.2em] text-xs uppercase mb-4 block">Wedding Inspiration</span>
+                        <h2 class="text-3xl md:text-4xl font-serif font-bold text-onyx-900 tracking-tight">Visualisasikan Impian Anda</h2>
+                    </div>
+                </div>
+                
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+                    <div class="grid gap-4 md:gap-6">
+                        <div class="rounded-3xl overflow-hidden aspect-square img-cinematic-container shadow-sm border border-ivory-200">
+                            <img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=600&q=80" alt="Details" class="w-full h-full object-cover img-cinematic">
+                        </div>
+                        <div class="rounded-3xl overflow-hidden aspect-[3/4] img-cinematic-container shadow-sm border border-ivory-200">
+                            <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=600&q=80" alt="Bridal Aesthetic" class="w-full h-full object-cover img-cinematic">
+                        </div>
+                    </div>
+                    <div class="grid gap-4 md:gap-6 md:pt-12">
+                        <div class="rounded-3xl overflow-hidden aspect-[3/4] img-cinematic-container shadow-sm border border-ivory-200">
+                            <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=600&q=80" alt="Table Setup" class="w-full h-full object-cover img-cinematic">
+                        </div>
+                        <div class="rounded-3xl overflow-hidden aspect-square img-cinematic-container shadow-sm border border-ivory-200 bg-ivory-50 flex items-center justify-center p-6 text-center">
+                            <div>
+                                <h3 class="font-serif text-2xl text-champagne-600 mb-2">Dreamy</h3>
+                                <p class="text-xs font-medium text-onyx-800/60 uppercase tracking-widest">Color Palette</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="grid gap-4 md:gap-6">
+                        <div class="rounded-3xl overflow-hidden aspect-[4/5] img-cinematic-container shadow-sm border border-ivory-200">
+                            <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=600&q=80" alt="Floral Arrangement" class="w-full h-full object-cover img-cinematic">
+                        </div>
+                        <div class="rounded-3xl overflow-hidden aspect-square img-cinematic-container shadow-sm border border-ivory-200">
+                            <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=600&q=80" alt="Decoration" class="w-full h-full object-cover img-cinematic">
+                        </div>
+                    </div>
+                    <div class="grid gap-4 md:gap-6 md:pt-16 hidden lg:grid">
+                        <div class="rounded-3xl overflow-hidden aspect-square img-cinematic-container shadow-sm border border-ivory-200">
+                            <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=600&q=80" alt="Couple Inspiration" class="w-full h-full object-cover img-cinematic">
+                        </div>
+                        <div class="rounded-3xl overflow-hidden aspect-[3/4] img-cinematic-container shadow-sm border border-ivory-200">
+                            <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=600&q=80" alt="Venue Inspiration" class="w-full h-full object-cover img-cinematic">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 5. PORTFOLIO WEDDING & FILTER ================= -->
+        <section id="portfolio" class="py-24 bg-ivory-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <span class="text-champagne-600 font-bold tracking-[0.2em] text-xs uppercase mb-4 block">Our Masterpiece</span>
+                    <h2 class="text-3xl md:text-4xl font-serif font-bold text-onyx-900 tracking-tight mb-8">Koleksi Momen Berkesan</h2>
+                    
+                    <!-- NEW Category Filter -->
+                    <div class="flex flex-wrap justify-center gap-2 md:gap-3">
+                        <button onclick="filterPortfolio('all', this)" class="portfolio-filter-btn px-5 py-2 rounded-full text-xs font-bold transition-all bg-champagne-500 text-white shadow-md border border-champagne-500">All Wedding</button>
+                        <button onclick="filterPortfolio('ballroom', this)" class="portfolio-filter-btn px-5 py-2 rounded-full text-xs font-bold transition-all bg-white text-onyx-800 hover:bg-champagne-50 border border-champagne-200">Ballroom</button>
+                        <button onclick="filterPortfolio('garden', this)" class="portfolio-filter-btn px-5 py-2 rounded-full text-xs font-bold transition-all bg-white text-onyx-800 hover:bg-champagne-50 border border-champagne-200">Garden</button>
+                        <button onclick="filterPortfolio('intimate', this)" class="portfolio-filter-btn px-5 py-2 rounded-full text-xs font-bold transition-all bg-white text-onyx-800 hover:bg-champagne-50 border border-champagne-200">Intimate</button>
+                        <button onclick="filterPortfolio('traditional', this)" class="portfolio-filter-btn px-5 py-2 rounded-full text-xs font-bold transition-all bg-white text-onyx-800 hover:bg-champagne-50 border border-champagne-200">Traditional</button>
+                        <button onclick="filterPortfolio('modern', this)" class="portfolio-filter-btn px-5 py-2 rounded-full text-xs font-bold transition-all bg-white text-onyx-800 hover:bg-champagne-50 border border-champagne-200">Modern</button>
+                    </div>
+                </div>
+
+                <!-- Masonry Gallery -->
+                <div class="masonry-grid" id="portfolio-grid">
+                    <!-- Item 1 -->
+                    <div class="portfolio-item masonry-item rounded-[2rem] overflow-hidden group relative cursor-pointer img-cinematic-container shadow-sm hover:shadow-card" data-category="ballroom modern">
+                        <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=600&q=80" alt="Decoration" class="w-full h-auto img-cinematic block">
+                        <div class="absolute inset-0 bg-gradient-to-t from-onyx-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-6">
+                            <h4 class="text-white font-serif font-bold text-xl">Aesthetic Decoration</h4>
+                            <p class="text-champagne-300 text-xs font-medium">Grand Ballroom, Jakarta</p>
+                        </div>
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="portfolio-item masonry-item rounded-[2rem] overflow-hidden group relative cursor-pointer img-cinematic-container shadow-sm hover:shadow-card" data-category="ballroom traditional">
+                        <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=600&q=80" alt="Reception" class="w-full h-auto img-cinematic block">
+                        <div class="absolute inset-0 bg-gradient-to-t from-onyx-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-6">
+                            <h4 class="text-white font-serif font-bold text-xl">Luxury Reception</h4>
+                            <p class="text-champagne-300 text-xs font-medium">Hotel Mulia Senayan</p>
+                        </div>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="portfolio-item masonry-item rounded-[2rem] overflow-hidden group relative cursor-pointer img-cinematic-container shadow-sm hover:shadow-card" data-category="intimate traditional">
+                        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=600&q=80" alt="Akad Nikah" class="w-full h-auto img-cinematic block">
+                        <div class="absolute inset-0 bg-gradient-to-t from-onyx-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-6">
+                            <h4 class="text-white font-serif font-bold text-xl">Intimate Akad</h4>
+                            <p class="text-champagne-300 text-xs font-medium">Plataran Bromo</p>
+                        </div>
+                    </div>
+                    <!-- Item 4 -->
+                    <div class="portfolio-item masonry-item rounded-[2rem] overflow-hidden group relative cursor-pointer img-cinematic-container shadow-sm hover:shadow-card" data-category="garden intimate modern">
+                        <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=600&q=80" alt="Garden Wedding" class="w-full h-auto img-cinematic block">
+                        <div class="absolute inset-0 bg-gradient-to-t from-onyx-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-6">
+                            <h4 class="text-white font-serif font-bold text-xl">Garden Party</h4>
+                            <p class="text-champagne-300 text-xs font-medium">Pine Hill, Bandung</p>
+                        </div>
+                    </div>
+                    <!-- Item 5 -->
+                    <div class="portfolio-item masonry-item rounded-[2rem] overflow-hidden group relative cursor-pointer img-cinematic-container shadow-sm hover:shadow-card hidden md:block" data-category="intimate modern">
+                        <img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=600&q=80" alt="Details" class="w-full h-auto img-cinematic block">
+                        <div class="absolute inset-0 bg-gradient-to-t from-onyx-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-6">
+                            <h4 class="text-white font-serif font-bold text-xl">Timeless Details</h4>
+                            <p class="text-champagne-300 text-xs font-medium">Hand Bouquet & Ring</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-12 text-center">
+                    <a href="https://instagram.com" target="_blank" class="inline-flex items-center px-8 py-3.5 border border-champagne-400 rounded-full font-bold text-sm text-champagne-600 hover:bg-champagne-500 hover:text-white transition-colors">
+                        Lihat Lebih Banyak di Instagram
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 6. WEDDING SERVICES ================= -->
+        <section id="layanan" class="py-24 bg-wedding-gradient relative border-t border-ivory-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="text-champagne-600 font-bold tracking-[0.2em] text-xs uppercase mb-4 block">Premium Services</span>
+                    <h2 class="text-3xl md:text-4xl font-serif font-bold text-onyx-900 tracking-tight">Semua yang Anda Butuhkan, Dalam Satu Atap</h2>
+                </div>
+
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-6 lg:gap-8">
+                    <!-- Service 1 -->
+                    <div class="bg-white/80 backdrop-blur-md rounded-[2rem] p-8 border border-white hover:shadow-card hover:-translate-y-2 transition-all duration-300 group text-center">
+                        <div class="w-16 h-16 mx-auto bg-ivory-100 text-champagne-600 rounded-full flex items-center justify-center text-2xl mb-6 group-hover:bg-champagne-500 group-hover:text-white transition-colors duration-300 border border-champagne-200">
+                            <i class="fas fa-clipboard-list"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-onyx-900 mb-3">Wedding Organizer</h3>
+                        <p class="text-[11px] md:text-sm text-onyx-800/60 font-medium leading-relaxed">Perencanaan matang dan koordinasi hari H oleh tim profesional.</p>
+                    </div>
+                    
+                    <!-- Service 2 -->
+                    <div class="bg-white/80 backdrop-blur-md rounded-[2rem] p-8 border border-white hover:shadow-card hover:-translate-y-2 transition-all duration-300 group text-center">
+                        <div class="w-16 h-16 mx-auto bg-ivory-100 text-champagne-600 rounded-full flex items-center justify-center text-2xl mb-6 group-hover:bg-champagne-500 group-hover:text-white transition-colors duration-300 border border-champagne-200">
+                            <i class="fab fa-pagelines"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-onyx-900 mb-3">Aesthetic Decoration</h3>
+                        <p class="text-[11px] md:text-sm text-onyx-800/60 font-medium leading-relaxed">Dekorasi *custom* yang elegan sesuai dengan tema warna impian Anda.</p>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="bg-white/80 backdrop-blur-md rounded-[2rem] p-8 border border-white hover:shadow-card hover:-translate-y-2 transition-all duration-300 group text-center">
+                        <div class="w-16 h-16 mx-auto bg-ivory-100 text-champagne-600 rounded-full flex items-center justify-center text-2xl mb-6 group-hover:bg-champagne-500 group-hover:text-white transition-colors duration-300 border border-champagne-200">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-onyx-900 mb-3">Photo & Videography</h3>
+                        <p class="text-[11px] md:text-sm text-onyx-800/60 font-medium leading-relaxed">Dokumentasi sinematik untuk mengabadikan setiap emosi dan senyuman.</p>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="bg-white/80 backdrop-blur-md rounded-[2rem] p-8 border border-white hover:shadow-card hover:-translate-y-2 transition-all duration-300 group text-center">
+                        <div class="w-16 h-16 mx-auto bg-ivory-100 text-champagne-600 rounded-full flex items-center justify-center text-2xl mb-6 group-hover:bg-champagne-500 group-hover:text-white transition-colors duration-300 border border-champagne-200">
+                            <i class="fas fa-magic"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-onyx-900 mb-3">Makeup Artist</h3>
+                        <p class="text-[11px] md:text-sm text-onyx-800/60 font-medium leading-relaxed">MUA profesional untuk riasan *flawless* dan *timeless* di hari spesial.</p>
+                    </div>
+
+                    <!-- Service 5 -->
+                    <div class="bg-white/80 backdrop-blur-md rounded-[2rem] p-8 border border-white hover:shadow-card hover:-translate-y-2 transition-all duration-300 group text-center hidden md:block">
+                        <div class="w-16 h-16 mx-auto bg-ivory-100 text-champagne-600 rounded-full flex items-center justify-center text-2xl mb-6 group-hover:bg-champagne-500 group-hover:text-white transition-colors duration-300 border border-champagne-200">
+                            <i class="fas fa-music"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-onyx-900 mb-3">MC & Entertainment</h3>
+                        <p class="text-[11px] md:text-sm text-onyx-800/60 font-medium leading-relaxed">Pemandu acara dan *live music* untuk membangun suasana romantis.</p>
+                    </div>
+
+                    <!-- Service 6 -->
+                    <div class="bg-white/80 backdrop-blur-md rounded-[2rem] p-8 border border-white hover:shadow-card hover:-translate-y-2 transition-all duration-300 group text-center hidden md:block">
+                        <div class="w-16 h-16 mx-auto bg-ivory-100 text-champagne-600 rounded-full flex items-center justify-center text-2xl mb-6 group-hover:bg-champagne-500 group-hover:text-white transition-colors duration-300 border border-champagne-200">
+                            <i class="fas fa-envelope-open-text"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-onyx-900 mb-3">Invitation Design</h3>
+                        <p class="text-[11px] md:text-sm text-onyx-800/60 font-medium leading-relaxed">Pembuatan undangan cetak & digital eksklusif yang merepresentasikan Anda.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 7. TIMELINE WEDDING PROCESS ================= -->
+        <section class="py-24 bg-onyx-900 text-white relative overflow-hidden">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="text-center mb-16">
+                    <span class="text-champagne-500 font-bold tracking-[0.2em] text-xs uppercase mb-4 block">The Journey</span>
+                    <h2 class="text-3xl md:text-4xl font-serif font-bold tracking-tight mb-4">Langkah Menuju Hari Bahagia</h2>
+                    <p class="text-onyx-300 font-light text-sm md:text-base">Proses terstruktur untuk memastikan semuanya sempurna dan bebas stres.</p>
+                </div>
+
+                <div class="relative timeline-line">
+                    
+                    <!-- Step 1 -->
+                    <div class="relative flex items-center md:items-start mb-12 md:mb-16 pl-14 md:pl-0 md:justify-between group">
+                        <div class="absolute left-[11px] md:left-1/2 transform md:-translate-x-1/2 w-5 h-5 rounded-full bg-champagne-500 border-4 border-onyx-900 z-10 group-hover:scale-125 transition-transform"></div>
+                        <div class="md:w-5/12 md:text-right pr-0 md:pr-8 hidden md:block">
+                            <h4 class="text-xl font-serif font-bold text-champagne-400 mb-2">01. Consultation</h4>
+                            <p class="text-sm text-onyx-300 font-light">Diskusi awal untuk memahami impian, budget, dan konsep pernikahan yang Anda inginkan.</p>
+                        </div>
+                        <div class="w-full md:w-5/12 pl-0 md:pl-8 block md:hidden">
+                            <h4 class="text-xl font-serif font-bold text-champagne-400 mb-2">01. Consultation</h4>
+                            <p class="text-sm text-onyx-300 font-light">Diskusi awal untuk memahami impian, budget, dan konsep pernikahan.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="relative flex items-center md:items-start mb-12 md:mb-16 pl-14 md:pl-0 md:justify-between group md:flex-row-reverse">
+                        <div class="absolute left-[11px] md:left-1/2 transform md:-translate-x-1/2 w-5 h-5 rounded-full bg-champagne-500 border-4 border-onyx-900 z-10 group-hover:scale-125 transition-transform"></div>
+                        <div class="w-full md:w-5/12 pl-0 md:pl-8 text-left">
+                            <h4 class="text-xl font-serif font-bold text-champagne-400 mb-2">02. Concept Planning</h4>
+                            <p class="text-sm text-onyx-300 font-light">Pembuatan *moodboard*, pemilihan *venue*, dan penyusunan proposal vendor yang sesuai.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="relative flex items-center md:items-start mb-12 md:mb-16 pl-14 md:pl-0 md:justify-between group">
+                        <div class="absolute left-[11px] md:left-1/2 transform md:-translate-x-1/2 w-5 h-5 rounded-full bg-champagne-500 border-4 border-onyx-900 z-10 group-hover:scale-125 transition-transform"></div>
+                        <div class="md:w-5/12 md:text-right pr-0 md:pr-8 hidden md:block">
+                            <h4 class="text-xl font-serif font-bold text-champagne-400 mb-2">03. Vendor Coordination</h4>
+                            <p class="text-sm text-onyx-300 font-light">Kami yang akan mengatur pertemuan, *fitting*, *test food*, dan negosiasi dengan semua vendor.</p>
+                        </div>
+                        <div class="w-full md:w-5/12 pl-0 md:pl-8 block md:hidden">
+                            <h4 class="text-xl font-serif font-bold text-champagne-400 mb-2">03. Vendor Coordination</h4>
+                            <p class="text-sm text-onyx-300 font-light">Pengaturan pertemuan, *fitting*, *test food*, dan negosiasi vendor.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="relative flex items-center md:items-start mb-12 md:mb-16 pl-14 md:pl-0 md:justify-between group md:flex-row-reverse">
+                        <div class="absolute left-[11px] md:left-1/2 transform md:-translate-x-1/2 w-5 h-5 rounded-full bg-champagne-500 border-4 border-onyx-900 z-10 group-hover:scale-125 transition-transform"></div>
+                        <div class="w-full md:w-5/12 pl-0 md:pl-8 text-left">
+                            <h4 class="text-xl font-serif font-bold text-champagne-400 mb-2">04. Technical Meeting</h4>
+                            <p class="text-sm text-onyx-300 font-light">Rapat akbar bersama keluarga dan seluruh vendor untuk menyatukan alur acara (*rundown*).</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 5 -->
+                    <div class="relative flex items-center md:items-start mb-12 md:mb-16 pl-14 md:pl-0 md:justify-between group">
+                        <div class="absolute left-[11px] md:left-1/2 transform md:-translate-x-1/2 w-6 h-6 rounded-full bg-white border-4 border-champagne-500 z-10 group-hover:scale-125 transition-transform shadow-[0_0_15px_rgba(255,255,255,0.5)]"></div>
+                        <div class="md:w-5/12 md:text-right pr-0 md:pr-8 hidden md:block">
+                            <h4 class="text-2xl font-serif font-bold text-white mb-2">05. Wedding Day</h4>
+                            <p class="text-sm text-onyx-300 font-light">Momen Anda bersinar. Tim kami akan memastikan setiap detik berjalan *flawless* dan elegan.</p>
+                        </div>
+                        <div class="w-full md:w-5/12 pl-0 md:pl-8 block md:hidden">
+                            <h4 class="text-2xl font-serif font-bold text-white mb-2">05. Wedding Day</h4>
+                            <p class="text-sm text-onyx-300 font-light">Momen Anda bersinar. Tim kami memastikan setiap detik berjalan *flawless*.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- NEW 7.5: WEDDING REEL MOMENTS -->
+        <section class="py-24 bg-ivory-50 border-b border-ivory-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <span class="text-champagne-600 font-bold tracking-[0.2em] text-xs uppercase mb-4 block"><i class="fab fa-instagram"></i> Social Story</span>
+                    <h2 class="text-3xl md:text-4xl font-serif font-bold text-onyx-900 tracking-tight">Wedding Reel Moments</h2>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 justify-items-center">
+                    <!-- Reel 1 -->
+                    <div class="relative rounded-[2rem] overflow-hidden aspect-[9/16] w-full max-w-[320px] shadow-card group cursor-pointer border border-champagne-200/50">
+                        <img src="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?auto=format&fit=crop&w=400&q=80" alt="Bride Prep" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-onyx-900/80 via-transparent to-transparent"></div>
+                        
+                        <div class="absolute top-4 right-4 text-white text-[10px] font-bold bg-onyx-900/40 backdrop-blur-md px-2 py-1 rounded-md flex items-center gap-1"><i class="fas fa-play"></i> 14.5K</div>
+                        <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-14 h-14 bg-white/20 backdrop-blur-sm rounded-full flex items-center justify-center text-white text-xl pl-1 play-btn-pulse group-hover:bg-champagne-500 group-hover:text-white transition-colors"><i class="fas fa-play"></i></div>
+                        
+                        <div class="absolute bottom-6 left-6 right-6">
+                            <h4 class="text-white font-serif font-bold text-lg mb-1">Morning Preparation</h4>
+                            <p class="text-champagne-300 text-xs font-light">The calm before beautiful chaos.</p>
+                        </div>
+                    </div>
+
+                    <!-- Reel 2 -->
+                    <div class="relative rounded-[2rem] overflow-hidden aspect-[9/16] w-full max-w-[320px] shadow-card group cursor-pointer border border-champagne-200/50">
+                        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=400&q=80" alt="Akad Moment" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-onyx-900/80 via-transparent to-transparent"></div>
+                        
+                        <div class="absolute top-4 right-4 text-white text-[10px] font-bold bg-onyx-900/40 backdrop-blur-md px-2 py-1 rounded-md flex items-center gap-1"><i class="fas fa-play"></i> 32K</div>
+                        <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-14 h-14 bg-white/20 backdrop-blur-sm rounded-full flex items-center justify-center text-white text-xl pl-1 play-btn-pulse group-hover:bg-champagne-500 group-hover:text-white transition-colors"><i class="fas fa-play"></i></div>
+                        
+                        <div class="absolute bottom-6 left-6 right-6">
+                            <h4 class="text-white font-serif font-bold text-lg mb-1">Holy Matrimony</h4>
+                            <p class="text-champagne-300 text-xs font-light">Janji suci sehidup semati.</p>
+                        </div>
+                    </div>
+
+                    <!-- Reel 3 -->
+                    <div class="relative rounded-[2rem] overflow-hidden aspect-[9/16] w-full max-w-[320px] shadow-card group cursor-pointer border border-champagne-200/50 hidden lg:block">
+                        <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=400&q=80" alt="First Dance" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-onyx-900/80 via-transparent to-transparent"></div>
+                        
+                        <div class="absolute top-4 right-4 text-white text-[10px] font-bold bg-onyx-900/40 backdrop-blur-md px-2 py-1 rounded-md flex items-center gap-1"><i class="fas fa-play"></i> 45.2K</div>
+                        <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-14 h-14 bg-white/20 backdrop-blur-sm rounded-full flex items-center justify-center text-white text-xl pl-1 play-btn-pulse group-hover:bg-champagne-500 group-hover:text-white transition-colors"><i class="fas fa-play"></i></div>
+                        
+                        <div class="absolute bottom-6 left-6 right-6">
+                            <h4 class="text-white font-serif font-bold text-lg mb-1">Their First Dance</h4>
+                            <p class="text-champagne-300 text-xs font-light">Merayakan malam penuh magis.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 8. TESTIMONIAL COUPLE ================= -->
+        <section id="testimoni" class="py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <span class="text-champagne-600 font-bold tracking-[0.2em] text-xs uppercase mb-4 block">Love Stories</span>
+                    <h2 class="text-3xl md:text-4xl font-serif font-bold text-onyx-900 tracking-tight">Kisah Bahagia Mereka</h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Testi 1 -->
+                    <div class="bg-ivory-50 rounded-[2rem] p-8 border border-champagne-200 relative shadow-sm hover:shadow-card transition-shadow text-center">
+                        <img src="https://images.unsplash.com/photo-1522098635833-216c03d81fbe?auto=format&fit=crop&w=150&q=80" alt="Couple" class="w-20 h-20 rounded-full mx-auto mb-4 border-2 border-champagne-300 object-cover">
+                        <div class="text-champagne-500 text-sm mb-4 flex justify-center"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="text-onyx-800 font-light text-sm md:text-base leading-relaxed mb-6 italic">"Pernikahan impian kami benar-benar terwujud! Dekorasi *garden party*-nya sangat cantik melebihi ekspektasi. Tim UP2 sangat tanggap dan menenangkan kami yang sempat panik. Thank you so much!"</p>
+                        
+                        <div>
+                            <h4 class="font-bold font-serif text-onyx-900 text-lg">Nadia & Kevin</h4>
+                            <div class="flex flex-col items-center gap-1 mt-1">
+                                <!-- NEW Badge Detail -->
+                                <span class="border border-champagne-300 text-champagne-600 px-2.5 py-0.5 rounded-full text-[9px] font-bold uppercase tracking-wider bg-white">Garden Wedding • 250 Pax</span>
+                                <span class="text-[9px] text-onyx-500 font-bold uppercase tracking-widest flex items-center mt-1"><i class="fas fa-check-circle text-blush-300 mr-1"></i> Verified Couple</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testi 2 -->
+                    <div class="bg-ivory-50 rounded-[2rem] p-8 border border-champagne-200 relative shadow-sm hover:shadow-card transition-shadow text-center md:-translate-y-4">
+                        <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=150&q=80" alt="Couple" class="w-20 h-20 rounded-full mx-auto mb-4 border-2 border-champagne-300 object-cover">
+                        <div class="text-champagne-500 text-sm mb-4 flex justify-center"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="text-onyx-800 font-light text-sm md:text-base leading-relaxed mb-6 italic">"Dari *technical meeting* sampai hari H, semuanya berjalan *seamless*. Kami dan keluarga besar bisa fokus menikmati acara tanpa pusing mikirin vendor. Konsep *intimate luxury*-nya dapet banget."</p>
+                        
+                        <div>
+                            <h4 class="font-bold font-serif text-onyx-900 text-lg">Sarah & Michael</h4>
+                            <div class="flex flex-col items-center gap-1 mt-1">
+                                <!-- NEW Badge Detail -->
+                                <span class="border border-champagne-300 text-champagne-600 px-2.5 py-0.5 rounded-full text-[9px] font-bold uppercase tracking-wider bg-white">Luxury Intimate • 120 Pax</span>
+                                <span class="text-[9px] text-onyx-500 font-bold uppercase tracking-widest flex items-center mt-1"><i class="fas fa-check-circle text-blush-300 mr-1"></i> Verified Couple</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testi 3 -->
+                    <div class="bg-ivory-50 rounded-[2rem] p-8 border border-champagne-200 relative shadow-sm hover:shadow-card transition-shadow text-center">
+                        <img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?auto=format&fit=crop&w=150&q=80" alt="Couple" class="w-20 h-20 rounded-full mx-auto mb-4 border-2 border-champagne-300 object-cover">
+                        <div class="text-champagne-500 text-sm mb-4 flex justify-center"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+                        <p class="text-onyx-800 font-light text-sm md:text-base leading-relaxed mb-6 italic">"Sangat profesional! WO yang bisa memadukan *style* tradisional dengan modern *elegance*. Tamu undangan memuji *rundown* yang rapi dan makanan yang nggak pernah kosong."</p>
+                        
+                        <div>
+                            <h4 class="font-bold font-serif text-onyx-900 text-lg">Dian & Arya</h4>
+                            <div class="flex flex-col items-center gap-1 mt-1">
+                                <!-- NEW Badge Detail -->
+                                <span class="border border-champagne-300 text-champagne-600 px-2.5 py-0.5 rounded-full text-[9px] font-bold uppercase tracking-wider bg-white">Luxury Ballroom • 800 Pax</span>
+                                <span class="text-[9px] text-onyx-500 font-bold uppercase tracking-widest flex items-center mt-1"><i class="fas fa-check-circle text-blush-300 mr-1"></i> Verified Couple</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 9. PROMO SECTION ================= -->
+        <section id="promo" class="py-20 bg-ivory-100">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="bg-luxury-gradient rounded-[3rem] p-8 md:p-14 shadow-2xl relative overflow-hidden flex flex-col lg:flex-row items-center gap-10">
+                    
+                    <!-- Decor Blur -->
+                    <div class="absolute top-0 right-0 w-96 h-96 bg-champagne-600/20 rounded-full blur-[80px] pointer-events-none"></div>
+
+                    <!-- Left Content -->
+                    <div class="w-full lg:w-7/12 relative z-10 text-center lg:text-left">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 bg-champagne-500/20 border border-champagne-400 text-champagne-400 text-[10px] font-bold rounded-full uppercase tracking-wider mb-6">
+                            <span class="w-1.5 h-1.5 rounded-full bg-champagne-400 animate-pulse"></span> Limited Slot 2026
+                        </div>
+                        <h2 class="text-3xl md:text-5xl font-serif font-bold text-white mb-4 tracking-tight">Special Wedding Package</h2>
+                        <p class="text-onyx-300 font-light mb-8 text-sm md:text-base">*Book* tanggal pernikahan Anda bulan ini dan nikmati *privilege* eksklusif bernilai jutaan rupiah untuk menyempurnakan hari bahagia Anda.</p>
+                        
+                        <div class="space-y-4 mb-10 text-left w-max mx-auto lg:mx-0">
+                            <p class="text-white font-medium flex items-center"><i class="fas fa-gift text-champagne-400 w-6 text-center mr-2"></i> Free Engagement Session (Photo/Video)</p>
+                            <p class="text-white font-medium flex items-center"><i class="fas fa-gift text-champagne-400 w-6 text-center mr-2"></i> Bonus 100 Pcs Digital Invitation</p>
+                            <p class="text-white font-medium flex items-center"><i class="fas fa-gift text-champagne-400 w-6 text-center mr-2"></i> Cashback Tambahan Dekorasi</p>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row items-center lg:items-start gap-4">
+                            <a href="#konsultasi" class="px-8 py-3.5 bg-champagne-500 hover:bg-champagne-600 text-white text-sm font-bold rounded-full transition-all shadow-glow transform hover:-translate-y-1 w-full sm:w-auto text-center">
+                                Klaim Promo Ini
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right Image Box -->
+                    <div class="w-full lg:w-5/12 relative z-10 hidden md:block">
+                        <div class="relative rounded-t-full rounded-b-[2rem] overflow-hidden aspect-[3/4] border-4 border-champagne-400/30">
+                            <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=600&q=80" alt="Promo Wedding" class="w-full h-full object-cover opacity-90">
+                            <div class="absolute bottom-0 w-full bg-gradient-to-t from-onyx-900 to-transparent pt-20 pb-6 px-6 text-center">
+                                <p class="text-champagne-400 text-xs font-bold uppercase tracking-widest mb-1">Promo Berakhir Dalam</p>
+                                <p class="text-2xl font-serif font-bold text-white tracking-widest">14 : 05 : 23</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 10. FAQ ================= -->
+        <section id="faq" class="py-24 bg-white border-y border-ivory-200">
+            <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-serif font-bold text-onyx-900 tracking-tight">Pertanyaan Seputar Wedding</h2>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="bg-ivory-50 rounded-2xl border border-champagne-200 overflow-hidden transition-colors hover:border-champagne-400 shadow-sm">
+                        <button class="faq-btn w-full px-8 py-6 text-left flex justify-between items-center focus:outline-none">
+                            <span class="font-bold font-serif text-onyx-900 text-lg">Apakah tersedia custom konsep wedding?</span>
+                            <i class="fas fa-chevron-down text-champagne-600 faq-icon text-sm"></i>
+                        </button>
+                        <div class="faq-content px-8 text-onyx-800/70 font-light text-sm md:text-base leading-relaxed">
+                            Tentu saja. Semua paket yang kami tawarkan bersifat fleksibel dan dapat di-custom (disesuaikan) sepenuhnya dengan impian, tema warna, dan *budget* Anda. Tim *planner* kami akan membantu merancangnya.
+                        </div>
+                    </div>
+                    
+                    <div class="bg-ivory-50 rounded-2xl border border-champagne-200 overflow-hidden transition-colors hover:border-champagne-400 shadow-sm">
+                        <button class="faq-btn w-full px-8 py-6 text-left flex justify-between items-center focus:outline-none">
+                            <span class="font-bold font-serif text-onyx-900 text-lg">Berapa lama waktu ideal persiapan wedding?</span>
+                            <i class="fas fa-chevron-down text-champagne-600 faq-icon text-sm"></i>
+                        </button>
+                        <div class="faq-content px-8 text-onyx-800/70 font-light text-sm md:text-base leading-relaxed">
+                            Waktu ideal persiapan adalah 6 hingga 12 bulan sebelum hari H untuk mengamankan *venue* dan vendor terbaik. Namun, kami juga berpengalaman menangani *express wedding* dalam waktu 2-3 bulan persiapan.
+                        </div>
+                    </div>
+                    
+                    <div class="bg-ivory-50 rounded-2xl border border-champagne-200 overflow-hidden transition-colors hover:border-champagne-400 shadow-sm">
+                        <button class="faq-btn w-full px-8 py-6 text-left flex justify-between items-center focus:outline-none">
+                            <span class="font-bold font-serif text-onyx-900 text-lg">Apakah melayani konsep Intimate Wedding?</span>
+                            <i class="fas fa-chevron-down text-champagne-600 faq-icon text-sm"></i>
+                        </button>
+                        <div class="faq-content px-8 text-onyx-800/70 font-light text-sm md:text-base leading-relaxed">
+                            Sangat melayani. Saat ini *Intimate Wedding* (50 - 200 pax) sangat diminati. Kami memiliki rekomendasi *hidden gem venue* yang cocok untuk acara sakral yang hangat hanya bersama keluarga dan kerabat terdekat.
+                        </div>
+                    </div>
+
+                    <div class="bg-ivory-50 rounded-2xl border border-champagne-200 overflow-hidden transition-colors hover:border-champagne-400 shadow-sm">
+                        <button class="faq-btn w-full px-8 py-6 text-left flex justify-between items-center focus:outline-none">
+                            <span class="font-bold font-serif text-onyx-900 text-lg">Bagaimana sistem pembayaran jasanya?</span>
+                            <i class="fas fa-chevron-down text-champagne-600 faq-icon text-sm"></i>
+                        </button>
+                        <div class="faq-content px-8 text-onyx-800/70 font-light text-sm md:text-base leading-relaxed">
+                            Kami menggunakan sistem termin yang ringan: 20% Booking Fee / Down Payment, 40% pada pertengahan persiapan, dan pelunasan 40% sisanya dibayarkan 2 minggu sebelum Hari H.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 11. FINAL CTA ================= -->
+        <section id="konsultasi" class="py-24 bg-white relative">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <!-- NEW Urgency Boost -->
+                <div class="text-center mb-6 animate-pulse-soft">
+                    <span class="inline-flex items-center gap-2 bg-blush-50 border border-blush-200 text-blush-600 text-xs font-bold px-4 py-1.5 rounded-full uppercase tracking-wider shadow-sm">
+                        <i class="fas fa-bell"></i> Popular Wedding Date Cepat Full. Booking 2026 Terbatas!
+                    </span>
+                </div>
+
+                <div class="bg-gradient-to-br from-onyx-900 via-onyx-800 to-onyx-900 rounded-[3rem] p-10 md:p-16 lg:p-24 text-center relative overflow-hidden shadow-[0_20px_50px_rgba(212,175,55,0.15)] border-2 border-champagne-400/40">
+                    
+                    <!-- Clean glowing background -->
+                    <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(212,175,55,0.15)_0%,transparent_70%)] pointer-events-none"></div>
+                    <div class="absolute top-0 right-0 w-64 h-64 bg-champagne-500/10 rounded-full blur-[80px] pointer-events-none"></div>
+                    <div class="absolute bottom-0 left-0 w-64 h-64 bg-blush-300/10 rounded-full blur-[80px] pointer-events-none"></div>
+
+                    <div class="relative z-10 max-w-2xl mx-auto">
+                        <h2 class="text-3xl md:text-4xl lg:text-5xl font-serif font-bold text-white mb-6 tracking-tight leading-tight drop-shadow-md">Siap Mewujudkan Pernikahan Impian Anda?</h2>
+                        <p class="text-ivory-100 opacity-90 mb-10 leading-relaxed text-sm md:text-base font-light max-w-lg mx-auto drop-shadow">Konsultasikan konsep wedding terbaik Anda bersama tim profesional kami dan ciptakan momen romantis yang tak terlupakan.</p>
+                        
+                        <div class="flex flex-col sm:flex-row justify-center gap-4">
+                            <a href="https://wa.link/i8w855" target="_blank" class="px-10 py-4 font-bold rounded-full text-onyx-900 bg-white hover:bg-ivory-100 transition-all shadow-glow transform hover:-translate-y-1 text-sm flex items-center justify-center">
+                                Konsultasi Sekarang
+                            </a>
+                            <a href="https://wa.link/i8w855" target="_blank" class="px-10 py-4 font-bold rounded-full text-white bg-white/10 border border-white/30 hover:bg-white/20 transition-all flex items-center justify-center text-sm shadow-sm backdrop-blur">
+                                <i class="fab fa-whatsapp text-blush-300 mr-2 text-lg"></i> Chat WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= 12. FOOTER ================= -->
+    <footer class="bg-ivory-50 pt-20 pb-10 border-t border-ivory-200 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            
+            <!-- Top Footer -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-12 mb-16 border-b border-ivory-200 pb-12">
+                <!-- Brand -->
+                <div class="md:col-span-4 flex flex-col items-center md:items-start text-center md:text-left">
+                    <a href="#" class="flex items-center gap-3 mb-6 group">
+                        <div class="w-10 h-10 bg-onyx-900 text-champagne-400 rounded-full flex items-center justify-center font-serif italic font-bold text-xl shadow-glass border border-champagne-300 overflow-hidden">
+                            U
+                        </div>
+                        <div class="flex flex-col text-left">
+                            <span class="font-serif font-bold text-xl tracking-tight text-onyx-900 leading-none">UP2 Wedding</span>
+                            <span class="text-[9px] font-sans font-bold text-champagne-600 uppercase tracking-[0.25em] mt-0.5">Studio</span>
+                        </div>
+                    </a>
+                    <p class="text-sm text-onyx-800/70 font-light leading-relaxed mb-6 max-w-sm">Merangkai setiap detail romansa menjadi sebuah mahakarya. *Your luxury & intimate wedding planner*.</p>
+                    <div class="flex gap-3">
+                        <a href="#" class="w-10 h-10 rounded-full bg-white border border-champagne-200 flex items-center justify-center text-onyx-800 hover:text-white hover:bg-champagne-500 hover:border-champagne-500 transition-colors shadow-sm"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white border border-champagne-200 flex items-center justify-center text-onyx-800 hover:text-white hover:bg-champagne-500 hover:border-champagne-500 transition-colors shadow-sm"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white border border-champagne-200 flex items-center justify-center text-onyx-800 hover:text-white hover:bg-champagne-500 hover:border-champagne-500 transition-colors shadow-sm"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+
+                <!-- Links 1 -->
+                <div class="md:col-span-2 md:col-start-6 text-center md:text-left">
+                    <h4 class="font-serif font-bold text-onyx-900 mb-5 text-sm uppercase tracking-widest">Sitemap</h4>
+                    <ul class="space-y-4 text-sm font-medium text-onyx-800/70">
+                        <li><a href="#paket" class="hover:text-champagne-600 transition-colors">Paket Wedding</a></li>
+                        <li><a href="#portfolio" class="hover:text-champagne-600 transition-colors">Portfolio</a></li>
+                        <li><a href="#layanan" class="hover:text-champagne-600 transition-colors">Vendor & Layanan</a></li>
+                        <li><a href="#faq" class="hover:text-champagne-600 transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact & Mini CTA -->
+                <div class="md:col-span-5 text-center md:text-left flex flex-col">
+                    <h4 class="font-serif font-bold text-onyx-900 mb-5 text-sm uppercase tracking-widest">Hubungi Kami</h4>
+                    <ul class="space-y-4 text-sm font-medium text-onyx-800/70 inline-block text-left mb-6">
+                        <li class="flex items-start gap-3"><i class="fas fa-map-marker-alt text-champagne-500 text-lg mt-0.5 w-5 text-center"></i> <span>The Wedding Tower Lt.5<br>Sudirman, Jakarta 12190</span></li>
+                        <li class="flex items-center gap-3"><i class="fas fa-envelope text-champagne-500 text-lg w-5 text-center"></i> <span>hello@up2wedding.com</span></li>
+                    </ul>
+
+                    <!-- NEW Footer Mini CTA -->
+                    <div class="mt-auto pt-4 border-t border-champagne-200/50">
+                        <p class="text-xs text-onyx-800 font-bold mb-3">Free Wedding Consultation via WhatsApp</p>
+                        <a href="https://wa.link/i8w855" target="_blank" class="inline-flex items-center justify-center w-full sm:w-auto px-6 py-3 bg-white/60 border border-champagne-300 text-champagne-600 text-xs font-bold rounded-xl transition-all hover:bg-champagne-500 hover:text-white hover:border-champagne-500 shadow-sm group backdrop-blur">
+                            <i class="fab fa-whatsapp mr-2 text-base group-hover:animate-pulse"></i> Chat Wedding Planner
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Trust Banner -->
+            <div class="w-full mb-8 flex justify-center">
+                <div class="inline-flex flex-wrap justify-center gap-x-6 gap-y-3 bg-white border border-champagne-200 px-6 py-3 rounded-full text-[10px] sm:text-xs text-onyx-800 font-bold uppercase tracking-widest shadow-sm">
+                    <span class="flex items-center"><i class="fas fa-crown text-champagne-500 mr-1.5"></i> Luxury Wedding Expert</span>
+                    <span class="hidden sm:inline text-ivory-200">|</span> 
+                    <span class="flex items-center"><i class="fas fa-heart text-blush-300 mr-1.5"></i> Trusted by 300+ Couple</span>
+                    <span class="hidden sm:inline text-ivory-200">|</span> 
+                    <span class="flex items-center"><i class="fas fa-star text-champagne-500 mr-1.5"></i> Premium Organizer</span>
+                </div>
+            </div>
+            
+            <!-- Bottom -->
+            <div class="flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left pt-4">
+                <div class="flex flex-col items-center md:items-start gap-1">
+                    <div class="text-xs text-onyx-800/50 font-bold">
+                        &copy; <script>document.write(new Date().getFullYear())</script> UP2WebKit by UP2 Digi-App. All rights reserved.
+                    </div>
+                    <a href="https://wa.link/i8w855" target="_blank" class="text-[9px] font-bold text-champagne-500 hover:text-champagne-600 transition-colors uppercase tracking-widest mt-1">Part of UP2 Digital Ecosystem</a>
+                </div>
+                <div class="text-right">
+                    <p class="text-xs text-onyx-800/50 font-bold">Built with UP2 WebKit</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ================= 13. FLOATING WHATSAPP ================= -->
+    <div class="fixed bottom-8 right-6 z-[100] flex flex-col items-end gap-2 group">
+        <!-- Tooltip -->
+        <div class="bg-onyx-900 text-white text-[10px] font-bold px-3 py-2 rounded-lg shadow-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 translate-y-2 group-hover:translate-y-0 relative uppercase tracking-wider border border-onyx-800">
+            Chat Wedding Consultant
+            <div class="absolute -bottom-1 right-5 w-2 h-2 bg-onyx-900 rotate-45 border-r border-b border-onyx-800"></div>
+        </div>
+        <!-- Button -->
+        <a href="https://wa.link/i8w855" target="_blank" class="bg-[#25D366] text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg hover:bg-[#1EBE5D] transition-colors relative animate-pulse-wa group-hover:scale-110 transform duration-300">
+            <i class="fab fa-whatsapp text-3xl relative z-10"></i>
+        </a>
+    </div>
+
+    <!-- ================= SCRIPTS ================= -->
+    <script>
+        // Mobile Menu Toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            var menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Navbar Scroll Interaction
+        window.addEventListener('scroll', function() {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 20) {
+                nav.classList.add('scrolled');
+                nav.classList.remove('py-4');
+            } else {
+                nav.classList.remove('scrolled');
+                nav.classList.add('py-4');
+            }
+        });
+
+        // Smooth Scrolling for Anchor Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href').substring(1);
+                if (!targetId) return;
+                const targetElement = document.getElementById(targetId);
+                if (targetElement) {
+                    const y = targetElement.getBoundingClientRect().top + window.scrollY - 80;
+                    window.scrollTo({ top: y, behavior: 'smooth' });
+                }
+                const mobileMenu = document.getElementById('mobile-menu');
+                if(mobileMenu && !mobileMenu.classList.contains('hidden')) {
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+
+        // FAQ Accordion Logic
+        const faqButtons = document.querySelectorAll('.faq-btn');
+        faqButtons.forEach(btn => {
+            btn.addEventListener('click', function() {
+                // Close all other
+                faqButtons.forEach(otherBtn => {
+                    if (otherBtn !== btn) {
+                        otherBtn.nextElementSibling.classList.remove('open');
+                        otherBtn.querySelector('.faq-icon').classList.remove('open');
+                        otherBtn.classList.remove('text-champagne-600');
+                    }
+                });
+
+                // Toggle current
+                const content = this.nextElementSibling;
+                const icon = this.querySelector('.faq-icon');
+                
+                content.classList.toggle('open');
+                icon.classList.toggle('open');
+                
+                if (content.classList.contains('open')) {
+                    this.classList.add('text-champagne-600');
+                } else {
+                    this.classList.remove('text-champagne-600');
+                }
+            });
+        });
+
+        // Portfolio Filter Logic
+        function filterPortfolio(category, btn) {
+            // Update Active Button Style
+            document.querySelectorAll('.portfolio-filter-btn').forEach(el => {
+                el.classList.remove('bg-champagne-500', 'text-white', 'shadow-md', 'border-champagne-500');
+                el.classList.add('bg-white', 'text-onyx-800', 'border-champagne-200');
+            });
+            btn.classList.remove('bg-white', 'text-onyx-800', 'border-champagne-200');
+            btn.classList.add('bg-champagne-500', 'text-white', 'shadow-md', 'border-champagne-500');
+
+            // Filter Items
+            const items = document.querySelectorAll('.portfolio-item');
+            items.forEach(item => {
+                const itemCategories = item.dataset.category.split(' ');
+                if (category === 'all' || itemCategories.includes(category)) {
+                    item.style.display = 'block';
+                    setTimeout(() => {
+                        item.style.opacity = '1';
+                        item.style.transform = 'scale(1)';
+                    }, 50);
+                } else {
+                    item.style.opacity = '0';
+                    item.style.transform = 'scale(0.95)';
+                    setTimeout(() => item.style.display = 'none', 500);
+                }
+            });
+        }
+    </script>
+</body>
+</html>
